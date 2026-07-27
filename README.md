@@ -22,19 +22,7 @@ An interactive computational imaging and 3D visualization project for analyzing 
 
 ## 📜 Abstract
 
-At **Shokur**, on the western slopes of Jebel al-Abyad in Oman, excavations are revealing a multi-period settlement centred on a Bronze Age tower and later second–first millennium BC horizons. 
-
-This poster examines a limestone slab (c. 1.00 × 0.90 m) recovered beside the tower perimeter. Its surface preserves shallow concavities and weathered marks whose status as petroglyphs was difficult to assess through conventional photography. 
-
-The slab was documented through computational imaging combining:
-1. **High-resolution photography & Image-based 3D/2.5D modelling** (for metric control)
-2. **Reflectance Transformation Imaging (RTI)** (to enhance reflectance and tool-mark visibility)
-3. **Multi-Scale Integral Invariant (MSII) filtering** (to isolate subtle curvature variations, separating faint pecked traces from erosion and post-depositional damage)
-
-The workflow identified schematic quadrupeds and a possible mounted figure, supporting the reading of the surface as a **petroglyph palimpsest**. A linear zoomorphic repertoire may be compared with earlier Omani rock-art traditions, while denser pecked/stippled motifs recall later repertoires of mobility and marking. 
-
-Although not independently dated, the slab’s recovery beside the tower places it within wider Arabian patterns of engraved stones acquiring significance through displacement, reuse and monumental association. The Shokur slab offers a case study for documenting fragile rock-art evidence in excavated contexts.
-
+At Shokur, on the western slopes of Jebel al-Abyad in Oman, excavations are revealing a multi-period settlement centred on a Bronze Age tower and later second–first millennium BC horizons. This poster examines a limestone slab, 0.83 × 0.72 m, recovered beside the tower perimeter. Its surface preserves shallow concavities and weathered marks whose status as petroglyphs was difficult to assess through conventional photography. The slab was documented through computational imaging combining high-resolution photography, image-based 3D/2.5D modelling, Reflectance Transformation Imaging (RTI) and Multi-Scale Integral Invariant (MSII) filtering. Each technique addressed a distinct problem: photographic and 3D recording provided metric control; RTI enhanced reflectance and tool-mark visibility; MSII filtering isolated subtle curvature variations, separating faint pecked traces from erosion and post-depositional damage. The workflow identified schematic quadrupeds and a possible mounted figure, supporting the reading of the surface as a petroglyph palimpsest. A linear zoomorphic repertoire may be compared with earlier Omani rock-art traditions, while denser pecked/stippled motifs recall later repertoires of mobility and marking. Although not independently dated, the slab’s recovery beside the tower places it within wider Arabian patterns of engraved stones acquiring significance through displacement, reuse and monumental association. The Shokur slab offers a case study for documenting fragile rock-art evidence in excavated contexts.
 ---
 
 ## 📚 References
